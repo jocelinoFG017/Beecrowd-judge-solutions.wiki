@@ -12,7 +12,7 @@ E que diferem das questões da URI--online--judge que estão estruturadas em ní
 <h2> EN </h2>
 
 Hello, welcome.
-  - Responses are divided into 50 p for each folder with the solution in their respective language.
+  - Responses are divided into 50/ for each folder with the solution in their respective language.
 
 <h3> Attention </h3>
 
