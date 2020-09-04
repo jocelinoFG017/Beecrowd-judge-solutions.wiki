@@ -1,7 +1,7 @@
 Welcome to the URI-online-judge-solutions wiki!
 
 Olá, Seja Bem-vindo.
- - As respostas estão divididas em 25 p/ cada pasta com a solução em sua respectiva linguagem.
+ - As respostas estão divididas em 50 p/ cada pasta com a solução em sua respectiva linguagem.
 
 <h3> Atenção </h3>
 
@@ -12,7 +12,7 @@ E que diferem das questões da URI--online--judge que estão estruturadas em ní
 <h2> EN </h2>
 
 Hello, welcome.
-  - Responses are divided into 25 p for each folder with the solution in their respective language.
+  - Responses are divided into 50 p for each folder with the solution in their respective language.
 
 <h3> Attention </h3>
 
